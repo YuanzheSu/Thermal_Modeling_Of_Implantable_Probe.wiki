@@ -14,7 +14,7 @@ The second thing to do is to select physics. The importance of this is addressed
 
 ![Physics_Heat Transfer](https://github.com/YuanzheSu/Thermal_Modeling_Of_Implantable_Probe/blob/master/assets/wiki/3.png)
 
-Note this is doing 'SinglePhysics' simulation. To do 'Multiphysics' simulation, it is recommended to look through the module to see if COMSOL have the built-in multiphysics condition. For example, we can find `Laser Heating' under the 'Heat Transfer' module. And after we click add, we can find that two physics module `Eelectromagnetic Waves, Beam Envelopes` and `Heat Transfer In Solids` are added. Also, a multiphysics module `Electromagnetic Heating` is also added to couple the above two physics module together. This should meet our need to simulate laser heating questions. 
+Note this is doing 'SinglePhysics' simulation. To do 'Multiphysics' simulation, it is recommended to look through the module to see if COMSOL have the built-in multiphysics condition. For example, we can find `Laser Heating` under the `Heat Transfer` module. And after we click add, we can find that two physics module `Eelectromagnetic Waves, Beam Envelopes` and `Heat Transfer In Solids` are added. Also, a multiphysics module `Electromagnetic Heating` is also added to couple the above two physics module together. This should meet our need to simulate laser heating questions. 
 
 ![Physics_Laser Heating](https://github.com/YuanzheSu/Thermal_Modeling_Of_Implantable_Probe/blob/master/assets/wiki/4.png)
 
